@@ -1,0 +1,9 @@
+{
+  "name": "creator-video",
+  "version": "1.0.0",
+  "description": "Creator Video Kit: turns a phone video into a finished, ready-to-post short. Cuts the pauses, adds a hook and captions, and checks what was said against your own brand rules.",
+  "author": {
+    "name": "Creator Video Kit"
+  },
+  "skills": "./skills/"
+}

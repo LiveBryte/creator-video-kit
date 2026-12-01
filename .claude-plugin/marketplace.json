@@ -1,0 +1,14 @@
+{
+  "name": "creator-video-kit",
+  "description": "A free video editing kit for Claude and Codex.",
+  "owner": {
+    "name": "Creator Video Kit"
+  },
+  "plugins": [
+    {
+      "name": "creator-video",
+      "source": "./",
+      "description": "Turns a phone video into a finished, ready-to-post short."
+    }
+  ]
+}
