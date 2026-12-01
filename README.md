@@ -12,11 +12,11 @@ It's free and runs on your own computer: ffmpeg, whisper.cpp, Python and the Mon
 
 ## Set up in Claude
 
-You need the Claude desktop app with a paid plan. Open the **Code** tab, start a new chat, and paste the message in [SETUP-PROMPT.md](SETUP-PROMPT.md). Claude installs everything (about 10 minutes, mostly one big download). Then quit and reopen Claude, start a new chat, and type **check my kit**.
+You need the Claude desktop app with a paid plan. Open the **Code** tab, start a new chat, and paste the message from [the Claude setup page](https://claude.ai/artifact/FKp2ennZZJN5eWYy1pVUpA) (or [SETUP-PROMPT.md](SETUP-PROMPT.md)). Claude installs everything (about 10 minutes, mostly one big download). Then quit and reopen Claude, start a new chat, and type **check my kit**.
 
 ## Set up in Codex
 
-Open Codex in the ChatGPT desktop app on Windows or Mac. Start a local chat and paste the message in [SETUP-PROMPT-CODEX.md](SETUP-PROMPT-CODEX.md). When it's done, quit and reopen the app, start a new local chat, and type **check my kit**.
+Open Codex in the ChatGPT desktop app on Windows or Mac. Start a local chat and paste the message from [the Codex setup page](https://claude.ai/artifact/JCR5LX2iTXcJCCX3REgGbW) (or [SETUP-PROMPT-CODEX.md](SETUP-PROMPT-CODEX.md)). When it's done, quit and reopen the app, start a new local chat, and type **check my kit**.
 
 ### For Claude and Codex
 
